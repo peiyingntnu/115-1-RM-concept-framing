@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>論文寫作的十種概念形構｜115-1 教育與社會科學研究法</title>
+<style>
+  :root{
+    --ink:#1f2933; --muted:#5f6c7b; --line:#e3e7ec; --bg:#f7f8fa; --card:#fff;
+    --accent:#1d5c63; --accent-soft:#e6f1f2; --warm:#b4532a; --warm-soft:#fbefe8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+    line-height:1.8;font-size:16px}
+  .wrap{max-width:980px;margin:0 auto;padding:48px 20px 80px}
+  header{margin-bottom:36px}
+  .eyebrow{color:var(--accent);font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+  h1{font-size:34px;line-height:1.3;margin:6px 0 4px}
+  .sub{color:var(--muted);font-size:17px;margin:0 0 18px}
+  .lead{background:var(--card);border-left:4px solid var(--accent);padding:16px 20px;border-radius:6px;margin:0}
+  .lead p{margin:0 0 8px}.lead p:last-child{margin:0}
+  h2{font-size:24px;margin:52px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+  h2 .n{color:var(--accent);margin-right:6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;position:relative}
+  .card .no{position:absolute;top:14px;right:16px;font-size:30px;font-weight:700;color:var(--accent-soft);
+    font-family:Georgia,serif;line-height:1}
+  .card h3{margin:0 0 2px;font-size:18px;color:var(--accent);padding-right:44px}
+  .card .en{font-size:13px;color:var(--muted);margin-bottom:10px}
+  .card p{margin:0 0 8px;font-size:15px}
+  .fig{display:block;width:100%;height:auto;max-height:150px;background:#fbfcfd;border:1px solid var(--line);border-radius:8px;margin:0 0 12px}
+  .wide-card{grid-column:1/-1}
+  .fig.wide{max-height:none;max-width:760px;margin:0 auto 14px}
+  .map{font-size:14px;color:var(--muted)}
+  .tag.e{background:#eef0f3;color:#3d4a5a}
+  .form{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-top:28px}
+  .form h3{margin:0 0 4px;font-size:20px;color:var(--accent)}
+  .form .hint{color:var(--muted);font-size:14px;margin:0 0 16px}
+  .fld{margin:0 0 16px}
+  .fld label,.fld .lab{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
+  .fld .sm{font-weight:400;color:var(--muted);font-size:13px}
+  .form input[type=text],.form textarea,.form select{width:100%;font:inherit;font-size:15px;padding:9px 12px;
+    border:1px solid #c9d1d9;border-radius:8px;background:#fff;color:var(--ink)}
+  .form textarea{min-height:76px;resize:vertical;line-height:1.6}
+  .form input:focus,.form textarea:focus,.form select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .fig-row{display:grid;grid-template-columns:200px 1fr;gap:10px;align-items:start}
+  @media(max-width:640px){.fig-row{grid-template-columns:1fr}}
+  .figbox{border-left:3px solid var(--accent-soft);padding-left:14px;margin:0 0 18px}
+  .figbox .t{font-weight:700;color:var(--accent);margin-bottom:6px}
+  .claim{background:var(--warm-soft);border-radius:10px;padding:14px 16px}
+  .arg{display:grid;grid-template-columns:28px 1fr;gap:8px;align-items:start;margin-bottom:8px}
+  .arg b{width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;text-align:center;line-height:26px;font-size:13px;margin-top:6px}
+  .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px}
+  button{font:inherit;font-size:15px;padding:9px 18px;border-radius:8px;border:1px solid var(--accent);cursor:pointer}
+  button.pri{background:var(--accent);color:#fff}
+  button.sec{background:#fff;color:var(--accent)}
+  button:focus-visible{outline:2px solid var(--warm);outline-offset:2px}
+  .stat{font-size:14px;color:var(--muted)}
+  .prog{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:6px 0 4px}
+  .prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s}
+  #out{display:none;margin-top:14px;min-height:200px;font-family:inherit}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  .tag{display:inline-block;font-size:12px;background:var(--accent-soft);color:var(--accent);
+    border-radius:4px;padding:0 7px;margin-right:6px;font-weight:600}
+  .tag.q{background:var(--warm-soft);color:var(--warm)}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);
+    border-radius:10px;overflow:hidden}
+  th,td{padding:11px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+  th{background:var(--accent);color:#fff;font-weight:600}
+  tr:last-child td{border-bottom:none}
+  tbody tr:nth-child(even){background:#fafbfc}
+  td:first-child{font-weight:600}
+  .note{background:var(--warm-soft);border-radius:8px;padding:14px 18px;font-size:15px;margin-top:16px}
+  .empty{border:1px dashed #c4ccd4;border-radius:8px;padding:14px 18px;color:var(--muted);font-size:15px;background:#fff}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  .steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:14px 18px 14px 60px;position:relative}
+  .steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;
+    background:var(--accent);color:#fff;text-align:center;line-height:30px;font-weight:700}
+  .steps b{color:var(--accent)}
+  .closing{margin-top:28px;font-size:18px;font-weight:600;padding:18px 22px;background:var(--accent);color:#fff;border-radius:10px}
+  .next{margin-top:28px;color:var(--muted);font-size:15px}
+  .next ul{margin:6px 0 0;padding-left:20px}
+  footer{margin-top:40px;color:var(--muted);font-size:13px}
+  @media print{body{background:#fff}.card,table,.steps li{break-inside:avoid}}
+
+html{scroll-behavior:smooth}
+nav.top{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+nav.top div{max-width:980px;margin:0 auto;padding:8px 12px;display:flex;gap:6px;overflow-x:auto}
+nav.top a{white-space:nowrap;text-decoration:none;color:var(--accent);font-size:14px;padding:4px 10px;border-radius:6px}
+nav.top a:hover{background:var(--accent-soft)}
+section,.card{scroll-margin-top:60px}
+.who{font-size:14px;color:var(--muted);margin:0 0 16px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+.fld input[type=text],.fld textarea,.fld select,#out{width:100%;font:inherit;font-size:15px;padding:9px 12px;
+  border:1px solid #c9d1d9;border-radius:8px;background:#fff;color:var(--ink)}
+.fld textarea,#out{resize:vertical;overflow:hidden;line-height:1.6;min-height:0}
+.fld input:focus,.fld textarea:focus,.fld select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.try{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+.try>summary{cursor:pointer;font-weight:700;color:var(--warm)}
+.cnt{font-weight:400;font-size:13px;color:var(--muted);margin-left:8px}
+.trybody{padding-top:12px}
+.hint{background:var(--warm-soft);border-radius:8px;padding:8px 12px}
+.hint summary{cursor:pointer;font-weight:600;color:var(--warm);font-size:14px}
+.hint p{margin:8px 0 2px}
+.stuck{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.stuck li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.stuck a{display:inline-block;margin:2px 0 0 8px;font-size:14px;color:var(--accent);
+  background:var(--accent-soft);border-radius:4px;padding:0 8px;text-decoration:none;font-weight:600}
+.checks label{display:flex;gap:10px;align-items:flex-start;margin-bottom:6px}
+.checks input{width:18px;height:18px;margin-top:6px;flex:none;accent-color:var(--accent)}
+.tw{overflow-x:auto}
+.warnbar{display:none;background:var(--warm-soft);color:var(--warm);border-radius:8px;padding:10px 14px;margin:14px 0 0}
+#out{display:none;margin-top:14px}
+@media print{nav.top,.bar{display:none}}
+</style>
+</head>
+<body>
+<nav class="top"><div><a href="#s0">開始</a><a href="#s1">十種形構</a><a href="#s2">比較</a><a href="#s3">我的三張圖</a><a href="#s4">檢核與繳交</a></div></nav>
+<div class="wrap">
+<header><div class="eyebrow">Ten Configurations of Academic Thinking and Argumentation</div><h1>論文寫作的十種概念形構</h1><p class="sub">把抽象的思考轉化為可見的結構</p><p class="who">115-1 教育與社會科學研究法｜授課教師：陳佩英 教授</p><div class="lead"><p>論文的概念形構，是將抽象的思考轉化為可見的結構。透過不同的圖形，研究者可以檢視概念之間的關係、論證的層次、理論的解釋力，以及研究問題如何形成。</p></div><p class="warnbar" id="warn">這個瀏覽器封鎖了網站資料，填寫內容不會被記住。離開前請先按「複製成文字」。</p></header>
+<section id="s0"><h2><span class="n">一</span>開始：先寫下你的題目</h2><p>順序是：寫下題目 → 挑一兩種形構試作 → 完成三張圖 → 把圖轉成文字。不必十種都做。</p><p>所有填寫框會隨你打的字自動伸縮。內容只暫存在你的瀏覽器，老師看不到。</p><div class="form"><div class="fld"><label for="who">姓名</label><input type="text" id="who"></div><div class="fld"><label for="title">我的研究題目</label><textarea id="title" rows="1" data-label="我的研究題目" placeholder="例：國中教師運用生成式 AI 備課的專業判斷"></textarea></div><div class="fld"><label for="rq">我目前的研究問題（還不完整也沒關係）</label><textarea id="rq" rows="2" data-label="我目前的研究問題（還不完整也沒關係）" placeholder=""></textarea></div></div><p style="margin-top:22px"><b>你現在卡在哪裡？</b>點一個建議的形構試試看。</p><ul class="stuck"><li>還說不清楚題目裡包含哪些概念<a href="#form1">放射圖</a><a href="#form2">樹狀圖</a></li><li>想說明問題的成因或概念之間的關係<a href="#form3">魚骨圖</a><a href="#form9">路徑圖</a><a href="#form6">同心圓</a></li><li>兩個相近的概念或理論分不清楚<a href="#form7">文氏圖</a><a href="#form8">矩陣圖</a></li><li>緒論寫不出「為什麼需要這項研究」<a href="#form4">故事山</a><a href="#form5">漏斗圖</a></li><li>我研究的是一段會反覆調整的歷程<a href="#form10">循環圖</a></li></ul></section>
+<section id="s1"><h2><span class="n">二</span>十種概念形構</h2><div class="grid">
+<div id="form1" class="card"><span class="no">01</span>
+    <h3>放射圖／心智圖</h3><div class="en">Mind Map</div>
+    <svg class="fig" viewBox="0 0 240 140" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ar1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1d5c63"/></marker><marker id="aw1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b4532a"/></marker></defs><line x1="120" y1="70" x2="120.0" y2="20.0" stroke="#1d5c63" stroke-width="1.4"/><line x1="120" y1="70" x2="196.0845213036123" y2="54.54915028125263" stroke="#1d5c63" stroke-width="1.4"/><line x1="120" y1="70" x2="167.02282018339787" y2="110.45084971874738" stroke="#1d5c63" stroke-width="1.4"/><line x1="120" y1="70" x2="72.97717981660216" y2="110.45084971874738" stroke="#1d5c63" stroke-width="1.4"/><line x1="120" y1="70" x2="43.91547869638771" y2="54.549150281252636" stroke="#1d5c63" stroke-width="1.4"/><ellipse cx="120" cy="20" rx="28" ry="14" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="120" y="24" text-anchor="middle" font-size="10.5" fill="#1d5c63" font-weight="normal">面向一</text><ellipse cx="196" cy="55" rx="28" ry="14" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="196" y="59" text-anchor="middle" font-size="10.5" fill="#1d5c63" font-weight="normal">面向二</text><ellipse cx="167" cy="110" rx="28" ry="14" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="167" y="114" text-anchor="middle" font-size="10.5" fill="#1d5c63" font-weight="normal">面向三</text><ellipse cx="73" cy="110" rx="28" ry="14" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="73" y="114" text-anchor="middle" font-size="10.5" fill="#1d5c63" font-weight="normal">面向四</text><ellipse cx="44" cy="55" rx="28" ry="14" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="44" y="59" text-anchor="middle" font-size="10.5" fill="#1d5c63" font-weight="normal">面向五</text><circle cx="120" cy="70" r="27" fill="#1d5c63"/><text x="120" y="74" text-anchor="middle" font-size="10.5" fill="#fff" font-weight="normal">核心概念</text></svg>
+    <p>由核心概念向外延伸，辨識相關概念與研究面向。</p>
+    <p><span class="tag">適用</span>研究初期、探索議題、盤點文獻。</p>
+    <p><span class="tag q">提問</span>這個議題涉及哪些概念？哪些是核心？</p>
+    <p><span class="tag e">範例</span>以「教師專業學習社群」為核心，盤點領導、信任、對話、學生學習等相關概念。</p>
+  <details class="try" data-form="1" data-name="放射圖"><summary>✏️ 用我的題目試一試<span class="cnt" id="cnt1"></span></summary><div class="trybody"><div class="fld"><label for="f1-0">我的核心概念是什麼？</label><textarea id="f1-0" rows="1" data-label="我的核心概念是什麼？" placeholder=""></textarea></div><div class="fld"><label for="f1-1">向外聯想：和它有關的概念（至少五個，一行一個）</label><textarea id="f1-1" rows="5" data-label="向外聯想：和它有關的概念（至少五個，一行一個）" placeholder=""></textarea></div><div class="fld"><label for="f1-2">圈出兩三個我真的要研究的。為什麼是它們？</label><textarea id="f1-2" rows="3" data-label="圈出兩三個我真的要研究的。為什麼是它們？" placeholder=""></textarea></div><details class="hint"><summary>寫完再看：想一想</summary><p>聯想到的不等於文獻支持的。哪一個概念是你「覺得有關」，但還沒讀到任何研究談過？</p></details></div></details>
+  </div>
+<div id="form2" class="card"><span class="no">02</span>
+    <h3>樹狀圖</h3><div class="en">Tree Diagram</div>
+    <svg class="fig" viewBox="0 0 240 140" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1d5c63"/></marker><marker id="aw2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b4532a"/></marker></defs><rect x="90" y="6" width="60" height="22" rx="5" fill="#1d5c63" stroke="#1d5c63" stroke-width="1.3"/><text x="120.0" y="21.0" text-anchor="middle" font-size="11" fill="#fff">上位概念</text><line x1="120" y1="28" x2="45" y2="52" stroke="#1d5c63" stroke-width="1.4"/><rect x="15" y="52" width="60" height="22" rx="5" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="45.0" y="67.0" text-anchor="middle" font-size="11" fill="#1d5c63">類別</text><line x1="120" y1="28" x2="120" y2="52" stroke="#1d5c63" stroke-width="1.4"/><rect x="90" y="52" width="60" height="22" rx="5" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="120.0" y="67.0" text-anchor="middle" font-size="11" fill="#1d5c63">類別</text><line x1="120" y1="28" x2="195" y2="52" stroke="#1d5c63" stroke-width="1.4"/><rect x="165" y="52" width="60" height="22" rx="5" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="195.0" y="67.0" text-anchor="middle" font-size="11" fill="#1d5c63">類別</text><line x1="45" y1="74" x2="25" y2="100" stroke="#1d5c63" stroke-width="1.4"/><rect x="7" y="100" width="36" height="22" rx="5" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="25.0" y="115.0" text-anchor="middle" font-size="10.5" fill="#1d5c63">面向</text><line x1="45" y1="74" x2="65" y2="100" stroke="#1d5c63" stroke-width="1.4"/><rect x="47" y="100" width="36" height="22" rx="5" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="65.0" y="115.0" text-anchor="middle" font-size="10.5" fill="#1d5c63">面向</text><line x1="120" y1="74" x2="100" y2="100" stroke="#1d5c63" stroke-width="1.4"/><rect x="82" y="100" width="36" height="22" rx="5" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="100.0" y="115.0" text-anchor="middle" font-size="10.5" fill="#1d5c63">面向</text><line x1="120" y1="74" x2="140" y2="100" stroke="#1d5c63" stroke-width="1.4"/><rect x="122" y="100" width="36" height="22" rx="5" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="140.0" y="115.0" text-anchor="middle" font-size="10.5" fill="#1d5c63">面向</text><line x1="195" y1="74" x2="175" y2="100" stroke="#1d5c63" stroke-width="1.4"/><rect x="157" y="100" width="36" height="22" rx="5" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="175.0" y="115.0" text-anchor="middle" font-size="10.5" fill="#1d5c63">面向</text><line x1="195" y1="74" x2="215" y2="100" stroke="#1d5c63" stroke-width="1.4"/><rect x="197" y="100" width="36" height="22" rx="5" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="215.0" y="115.0" text-anchor="middle" font-size="10.5" fill="#1d5c63">面向</text></svg>
+    <p>將概念依照上位、下位、類別及面向進行組織。</p>
+    <p><span class="tag">適用</span>名詞釋義、概念分類、文獻探討章節。</p>
+    <p><span class="tag q">提問</span>哪些概念包含哪些概念？分類依據是什麼？</p>
+    <p><span class="tag e">範例</span>「社會情緒學習」的核心能力可分為哪些類別？各類別下有哪些具體面向？</p>
+  <details class="try" data-form="2" data-name="樹狀圖"><summary>✏️ 用我的題目試一試<span class="cnt" id="cnt2"></span></summary><div class="trybody"><div class="fld"><label for="f2-0">最上位的概念</label><textarea id="f2-0" rows="1" data-label="最上位的概念" placeholder=""></textarea></div><div class="fld"><label for="f2-1">分成哪幾類？分類依據是什麼？</label><textarea id="f2-1" rows="3" data-label="分成哪幾類？分類依據是什麼？" placeholder=""></textarea></div><div class="fld"><label for="f2-2">每一類底下有哪些面向？出自哪一篇文獻？</label><textarea id="f2-2" rows="5" data-label="每一類底下有哪些面向？出自哪一篇文獻？" placeholder=""></textarea></div><details class="hint"><summary>寫完再看：想一想</summary><p>檢查兩件事：類別之間有沒有重疊？同一層是不是混用了兩種分類依據？</p></details></div></details>
+  </div>
+<div id="form3" class="card"><span class="no">03</span>
+    <h3>魚骨圖</h3><div class="en">Fishbone Diagram</div>
+    <svg class="fig" viewBox="0 0 240 140" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ar3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1d5c63"/></marker><marker id="aw3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b4532a"/></marker></defs><line x1="15" y1="70" x2="185" y2="70" stroke="#1d5c63" stroke-width="2.2"/><rect x="185" y="52" width="48" height="36" rx="5" fill="#1d5c63" stroke="#1d5c63" stroke-width="1.3"/><text x="209.0" y="74.0" text-anchor="middle" font-size="12" fill="#fff">現象</text><line x1="28" y1="18" x2="50" y2="70" stroke="#1d5c63" stroke-width="1.4"/><line x1="28" y1="122" x2="50" y2="70" stroke="#1d5c63" stroke-width="1.4"/><rect x="6" y="6" width="44" height="18" rx="5" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="28.0" y="19.0" text-anchor="middle" font-size="10" fill="#1d5c63">成因</text><rect x="6" y="116" width="44" height="18" rx="5" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="28.0" y="129.0" text-anchor="middle" font-size="10" fill="#1d5c63">成因</text><line x1="39" y1="44" x2="54" y2="44" stroke="#b4532a" stroke-width="1.2"/><line x1="39" y1="96" x2="54" y2="96" stroke="#b4532a" stroke-width="1.2"/><line x1="78" y1="18" x2="100" y2="70" stroke="#1d5c63" stroke-width="1.4"/><line x1="78" y1="122" x2="100" y2="70" stroke="#1d5c63" stroke-width="1.4"/><rect x="56" y="6" width="44" height="18" rx="5" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="78.0" y="19.0" text-anchor="middle" font-size="10" fill="#1d5c63">成因</text><rect x="56" y="116" width="44" height="18" rx="5" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="78.0" y="129.0" text-anchor="middle" font-size="10" fill="#1d5c63">成因</text><line x1="89" y1="44" x2="104" y2="44" stroke="#b4532a" stroke-width="1.2"/><line x1="89" y1="96" x2="104" y2="96" stroke="#b4532a" stroke-width="1.2"/><line x1="128" y1="18" x2="150" y2="70" stroke="#1d5c63" stroke-width="1.4"/><line x1="128" y1="122" x2="150" y2="70" stroke="#1d5c63" stroke-width="1.4"/><rect x="106" y="6" width="44" height="18" rx="5" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="128.0" y="19.0" text-anchor="middle" font-size="10" fill="#1d5c63">成因</text><rect x="106" y="116" width="44" height="18" rx="5" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="128.0" y="129.0" text-anchor="middle" font-size="10" fill="#1d5c63">成因</text><line x1="139" y1="44" x2="154" y2="44" stroke="#b4532a" stroke-width="1.2"/><line x1="139" y1="96" x2="154" y2="96" stroke="#b4532a" stroke-width="1.2"/></svg>
+    <p>將一個問題拆解為多種可能的成因及其子因素。</p>
+    <p><span class="tag">適用</span>問題分析、研究動機、多重因素探討。</p>
+    <p><span class="tag q">提問</span>造成這個現象的可能因素有哪些？</p>
+    <p><span class="tag e">範例</span>國中教師職業倦怠的可能成因：工作負荷、班級經營、行政事務、家長溝通、支持系統。</p>
+  <details class="try" data-form="3" data-name="魚骨圖"><summary>✏️ 用我的題目試一試<span class="cnt" id="cnt3"></span></summary><div class="trybody"><div class="fld"><label for="f3-0">我要解釋的現象</label><textarea id="f3-0" rows="1" data-label="我要解釋的現象" placeholder=""></textarea></div><div class="fld"><label for="f3-1">可能的成因與子因素（一個成因一行）</label><textarea id="f3-1" rows="5" data-label="可能的成因與子因素（一個成因一行）" placeholder=""></textarea></div><div class="fld"><label for="f3-2">哪些成因有文獻或資料支持？哪些目前只是我的猜測？</label><textarea id="f3-2" rows="3" data-label="哪些成因有文獻或資料支持？哪些目前只是我的猜測？" placeholder=""></textarea></div><details class="hint"><summary>寫完再看：想一想</summary><p>畫上去的線只表示「可能」。如果有人問「你怎麼知道是它造成的」，你拿得出什麼？</p></details></div></details>
+  </div>
+<div id="form4" class="card wide-card"><span class="no">04</span>
+    <h3>故事山</h3><div class="en">Story Mountain</div>
+    <svg class="fig wide" viewBox="0 0 760 385" role="img" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif"><path d="M20,310 L80,310 L121,280 L132,296 L171,222 L188,244 L210,170 L235,192 L330,95 L560,310 L740,310 L740,310 L20,310 Z" fill="#e6f1f2"/><path d="M20,310 L80,310 L121,280 L132,296 L171,222 L188,244 L210,170 L235,192 L330,95 L560,310 L740,310" fill="none" stroke="#1d5c63" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="80" cy="310" r="6" fill="#b4532a" stroke="#fff" stroke-width="2"/><circle cx="235" cy="192" r="6" fill="#b4532a" stroke="#fff" stroke-width="2"/><circle cx="330" cy="95" r="6" fill="#b4532a" stroke="#fff" stroke-width="2"/><circle cx="560" cy="310" r="6" fill="#b4532a" stroke="#fff" stroke-width="2"/><text x="330" y="34" text-anchor="middle" font-size="20" fill="#1d5c63" font-weight="700">高潮</text><text x="330" y="56" text-anchor="middle" font-size="13" fill="#5f6c7b" font-weight="normal">問題達到最高點！</text><text x="24" y="104" text-anchor="start" font-size="20" fill="#1d5c63" font-weight="700">情節上升</text><text x="24" y="128" text-anchor="start" font-size="13" fill="#5f6c7b" font-weight="normal">包含導向主要問題</text><text x="24" y="147" text-anchor="start" font-size="13" fill="#5f6c7b" font-weight="normal">或衝突的事件。</text><text x="470" y="172" text-anchor="start" font-size="20" fill="#1d5c63" font-weight="700">情節下降</text><text x="470" y="196" text-anchor="start" font-size="13" fill="#5f6c7b" font-weight="normal">角色努力解決</text><text x="470" y="215" text-anchor="start" font-size="13" fill="#5f6c7b" font-weight="normal">問題或衝突。</text><text x="24" y="342" text-anchor="start" font-size="20" fill="#1d5c63" font-weight="700">背景</text><text x="24" y="365" text-anchor="start" font-size="13" fill="#5f6c7b" font-weight="normal">包含角色與場景的介紹。</text><text x="740" y="342" text-anchor="end" font-size="20" fill="#1d5c63" font-weight="700">結局</text><text x="740" y="365" text-anchor="end" font-size="13" fill="#5f6c7b" font-weight="normal">故事最後如何收尾。</text><rect x="560" y="22" width="180" height="46" rx="8" fill="#fff" stroke="#1d5c63" stroke-width="1.5"/><text x="650" y="52" text-anchor="middle" font-size="22" fill="#1d5c63" font-weight="700">故事山</text></svg>
+    <p>將論述從背景鋪陳、問題形成，推進到研究缺口，再提出研究目的與預期貢獻。</p>
+    <p><span class="tag">適用</span>緒論、研究動機、問題意識的建構。</p>
+    <p><span class="tag q">提問</span>為什麼讀者讀到最後，會認為這項研究有必要進行？</p>
+    <p><span class="tag e">範例</span>生成式 AI 進入高中課堂之後，教師專業的角色為什麼需要重新定位？</p>
+    <p class="map"><span class="tag">對應論文</span>背景（背景鋪陳）→ 情節上升（問題形成）→ 高潮（研究缺口）→ 情節下降（研究目的）→ 結局（預期貢獻）</p>
+  <details class="try" data-form="4" data-name="故事山"><summary>✏️ 用我的題目試一試<span class="cnt" id="cnt4"></span></summary><div class="trybody"><div class="fld"><label for="f4-0">背景：讀者需要先知道什麼？</label><textarea id="f4-0" rows="2" data-label="背景：讀者需要先知道什麼？" placeholder=""></textarea></div><div class="fld"><label for="f4-1">情節上升：問題是怎麼形成的？</label><textarea id="f4-1" rows="3" data-label="情節上升：問題是怎麼形成的？" placeholder=""></textarea></div><div class="fld"><label for="f4-2">高潮：研究缺口是什麼？</label><textarea id="f4-2" rows="2" data-label="高潮：研究缺口是什麼？" placeholder=""></textarea></div><div class="fld"><label for="f4-3">情節下降：研究目的是什麼？</label><textarea id="f4-3" rows="2" data-label="情節下降：研究目的是什麼？" placeholder=""></textarea></div><div class="fld"><label for="f4-4">結局：預期貢獻是什麼？</label><textarea id="f4-4" rows="2" data-label="結局：預期貢獻是什麼？" placeholder=""></textarea></div><details class="hint"><summary>寫完再看：想一想</summary><p>「很少人研究」還不是缺口。這個缺口如果沒有補上，誰的理解或實務會受影響？</p></details></div></details>
+  </div>
+<div id="form5" class="card"><span class="no">05</span>
+    <h3>漏斗圖</h3><div class="en">Funnel Diagram</div>
+    <svg class="fig" viewBox="0 0 240 140" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ar5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1d5c63"/></marker><marker id="aw5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b4532a"/></marker></defs><polygon points="10,8 230,8 204,36 36,36" fill="#cfe3e5" stroke="#fff" stroke-width="1.5"/><text x="120" y="26" text-anchor="middle" font-size="11" fill="#1d5c63" font-weight="normal">廣泛議題</text><polygon points="36,38 204,38 178,66 62,66" fill="#a9cdd1" stroke="#fff" stroke-width="1.5"/><text x="120" y="56" text-anchor="middle" font-size="11" fill="#1d5c63" font-weight="normal">文獻與脈絡</text><polygon points="62,68 178,68 152,96 88,96" fill="#6fa8ae" stroke="#fff" stroke-width="1.5"/><text x="120" y="86" text-anchor="middle" font-size="11" fill="#fff" font-weight="normal">研究範圍</text><polygon points="88,98 152,98 144,126 96,126" fill="#1d5c63" stroke="#fff" stroke-width="1.5"/><text x="120" y="116" text-anchor="middle" font-size="11" fill="#fff" font-weight="normal">研究問題</text><line x1="120" y1="126" x2="120" y2="138" stroke="#b4532a" stroke-width="1.6" marker-end="url(#aw5)"/></svg>
+    <p>從廣泛議題逐步收斂至具體的研究問題。</p>
+    <p><span class="tag">適用</span>研究範圍界定、文獻探討、問題陳述。</p>
+    <p><span class="tag q">提問</span>如何從大到小、遠到近，最後聚焦自己的研究？</p>
+    <p><span class="tag e">範例</span>從「教育數位轉型」逐步聚焦到「高中教師運用生成式 AI 備課的專業判斷」。</p>
+  <details class="try" data-form="5" data-name="漏斗圖"><summary>✏️ 用我的題目試一試<span class="cnt" id="cnt5"></span></summary><div class="trybody"><div class="fld"><label for="f5-0">第一層：廣泛議題</label><textarea id="f5-0" rows="1" data-label="第一層：廣泛議題" placeholder=""></textarea></div><div class="fld"><label for="f5-1">第二層：文獻與脈絡</label><textarea id="f5-1" rows="3" data-label="第二層：文獻與脈絡" placeholder=""></textarea></div><div class="fld"><label for="f5-2">第三層：研究範圍（對象、場域、時間）</label><textarea id="f5-2" rows="2" data-label="第三層：研究範圍（對象、場域、時間）" placeholder=""></textarea></div><div class="fld"><label for="f5-3">第四層：研究問題</label><textarea id="f5-3" rows="2" data-label="第四層：研究問題" placeholder=""></textarea></div><details class="hint"><summary>寫完再看：想一想</summary><p>每往下一層，你捨棄了什麼？說得出理由嗎？最後一層的問題是你做得完的嗎？</p></details></div></details>
+  </div>
+<div id="form6" class="card"><span class="no">06</span>
+    <h3>同心圓／生態層次圖</h3><div class="en">Ecological Layers</div>
+    <svg class="fig" viewBox="0 0 240 140" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ar6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1d5c63"/></marker><marker id="aw6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b4532a"/></marker></defs><circle cx="80" cy="76" r="64" fill="#eef6f7" stroke="#1d5c63" stroke-width="1.2"/><circle cx="80" cy="76" r="48" fill="#d6e9eb" stroke="#1d5c63" stroke-width="1.2"/><circle cx="80" cy="76" r="32" fill="#b3d4d8" stroke="#1d5c63" stroke-width="1.2"/><circle cx="80" cy="76" r="16" fill="#1d5c63" stroke="#1d5c63" stroke-width="1.2"/><line x1="136" y1="44" x2="165" y2="16" stroke="#1d5c63" stroke-width="0.9"/><text x="168" y="20" text-anchor="start" font-size="11" fill="#1d5c63" font-weight="normal">政策／社會</text><line x1="122" y1="52" x2="165" y2="44" stroke="#1d5c63" stroke-width="0.9"/><text x="168" y="48" text-anchor="start" font-size="11" fill="#1d5c63" font-weight="normal">學校組織</text><line x1="108" y1="60" x2="165" y2="72" stroke="#1d5c63" stroke-width="0.9"/><text x="168" y="76" text-anchor="start" font-size="11" fill="#1d5c63" font-weight="normal">班級</text><line x1="94" y1="68" x2="165" y2="100" stroke="#1d5c63" stroke-width="0.9"/><text x="168" y="104" text-anchor="start" font-size="11" fill="#1d5c63" font-weight="normal">個人</text><text x="80" y="80" text-anchor="middle" font-size="10" fill="#fff" font-weight="normal">個人</text></svg>
+    <p>呈現個人與不同層次環境之間的嵌套關係。</p>
+    <p><span class="tag">適用</span>教育政策、學校組織、多層次教育現象。</p>
+    <p><span class="tag q">提問</span>現象發生在哪一層次？不同層次如何相互影響？</p>
+    <p><span class="tag e">範例</span>學生學習投入受到個人、班級、學校與教育政策各層次的影響。</p>
+  <details class="try" data-form="6" data-name="同心圓"><summary>✏️ 用我的題目試一試<span class="cnt" id="cnt6"></span></summary><div class="trybody"><div class="fld"><label for="f6-0">個人層次</label><textarea id="f6-0" rows="2" data-label="個人層次" placeholder=""></textarea></div><div class="fld"><label for="f6-1">班級層次</label><textarea id="f6-1" rows="2" data-label="班級層次" placeholder=""></textarea></div><div class="fld"><label for="f6-2">學校組織層次</label><textarea id="f6-2" rows="2" data-label="學校組織層次" placeholder=""></textarea></div><div class="fld"><label for="f6-3">政策／社會層次</label><textarea id="f6-3" rows="2" data-label="政策／社會層次" placeholder=""></textarea></div><div class="fld"><label for="f6-4">我的研究聚焦在哪一層？它和相鄰層次如何互相影響？</label><textarea id="f6-4" rows="3" data-label="我的研究聚焦在哪一層？它和相鄰層次如何互相影響？" placeholder=""></textarea></div><details class="hint"><summary>寫完再看：想一想</summary><p>你的資料蒐集得到哪一層，結論就比較有把握說到哪一層。問題與資料在同一層嗎？</p></details></div></details>
+  </div>
+<div id="form7" class="card"><span class="no">07</span>
+    <h3>文氏圖／交集圖</h3><div class="en">Venn Diagram</div>
+    <svg class="fig" viewBox="0 0 240 140" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ar7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1d5c63"/></marker><marker id="aw7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b4532a"/></marker></defs><circle cx="92" cy="70" r="46" fill="#1d5c63" fill-opacity=".22" stroke="#1d5c63" stroke-width="1.4"/><circle cx="148" cy="70" r="46" fill="#b4532a" fill-opacity=".22" stroke="#b4532a" stroke-width="1.4"/><text x="66" y="66" text-anchor="middle" font-size="11.5" fill="#1d5c63" font-weight="normal">概念 A</text><text x="66" y="82" text-anchor="middle" font-size="10" fill="#1d5c63" font-weight="normal">差異</text><text x="174" y="66" text-anchor="middle" font-size="11.5" fill="#b4532a" font-weight="normal">概念 B</text><text x="174" y="82" text-anchor="middle" font-size="10" fill="#b4532a" font-weight="normal">差異</text><text x="120" y="66" text-anchor="middle" font-size="11" fill="#333" font-weight="bold">共同</text><text x="120" y="82" text-anchor="middle" font-size="11" fill="#333" font-weight="bold">重疊</text></svg>
+    <p>辨識不同概念或理論的共同性、差異性及重疊範圍。</p>
+    <p><span class="tag">適用</span>相近概念的辨析、理論比較、概念整合。</p>
+    <p><span class="tag q">提問</span>兩個概念有何異同？能否互相取代？</p>
+    <p><span class="tag e">範例</span>「教師領導」與「教師專業自主」有哪些共同處與差異？能否互相取代？</p>
+  <details class="try" data-form="7" data-name="文氏圖"><summary>✏️ 用我的題目試一試<span class="cnt" id="cnt7"></span></summary><div class="trybody"><div class="fld"><label for="f7-0">概念 A 與概念 B</label><textarea id="f7-0" rows="1" data-label="概念 A 與概念 B" placeholder=""></textarea></div><div class="fld"><label for="f7-1">只屬於 A 的</label><textarea id="f7-1" rows="2" data-label="只屬於 A 的" placeholder=""></textarea></div><div class="fld"><label for="f7-2">只屬於 B 的</label><textarea id="f7-2" rows="2" data-label="只屬於 B 的" placeholder=""></textarea></div><div class="fld"><label for="f7-3">兩者重疊的</label><textarea id="f7-3" rows="2" data-label="兩者重疊的" placeholder=""></textarea></div><div class="fld"><label for="f7-4">能不能互相取代？我的研究要用哪一個，為什麼？</label><textarea id="f7-4" rows="3" data-label="能不能互相取代？我的研究要用哪一個，為什麼？" placeholder=""></textarea></div><details class="hint"><summary>寫完再看：想一想</summary><p>你寫的「差異」是學者的定義，還是日常語感？各找一個定義來對照。</p></details></div></details>
+  </div>
+<div id="form8" class="card"><span class="no">08</span>
+    <h3>矩陣圖／四象限圖</h3><div class="en">Matrix Diagram</div>
+    <svg class="fig" viewBox="0 0 240 140" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ar8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1d5c63"/></marker><marker id="aw8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b4532a"/></marker></defs><line x1="30" y1="124" x2="30" y2="10" stroke="#1d5c63" stroke-width="1.6" marker-end="url(#ar8)"/><line x1="30" y1="124" x2="226" y2="124" stroke="#1d5c63" stroke-width="1.6" marker-end="url(#ar8)"/><rect x="34" y="10" width="92" height="54" rx="5" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="80.0" y="41.0" text-anchor="middle" font-size="12" fill="#1d5c63">類型 II</text><rect x="130" y="10" width="92" height="54" rx="5" fill="#fbefe8" stroke="#1d5c63" stroke-width="1.3"/><text x="176.0" y="41.0" text-anchor="middle" font-size="12" fill="#1d5c63">類型 I</text><rect x="34" y="67" width="92" height="54" rx="5" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="80.0" y="98.0" text-anchor="middle" font-size="12" fill="#1d5c63">類型 III</text><rect x="130" y="67" width="92" height="54" rx="5" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="176.0" y="98.0" text-anchor="middle" font-size="12" fill="#1d5c63">類型 IV</text><text x="128" y="138" text-anchor="middle" font-size="10" fill="#1d5c63" font-weight="normal">面向 X（低 → 高）</text><text x="10" y="70" font-size="10" fill="#1d5c63" text-anchor="middle" transform="rotate(-90 10 70)">面向 Y</text></svg>
+    <p>以兩個或多個分析面向交叉分類，建立不同類型。</p>
+    <p><span class="tag">適用</span>類型學建構、跨案例比較、理論分析架構。</p>
+    <p><span class="tag q">提問</span>用哪兩個理論面向，可以區辨不同的現象？</p>
+    <p><span class="tag e">範例</span>以「政策推動方式（由上而下／由下而上）」和「學校回應方式（被動遵循／主動轉化）」區辨課程改革類型。</p>
+  <details class="try" data-form="8" data-name="矩陣圖"><summary>✏️ 用我的題目試一試<span class="cnt" id="cnt8"></span></summary><div class="trybody"><div class="fld"><label for="f8-0">面向 X（兩端是什麼）</label><textarea id="f8-0" rows="1" data-label="面向 X（兩端是什麼）" placeholder=""></textarea></div><div class="fld"><label for="f8-1">面向 Y（兩端是什麼）</label><textarea id="f8-1" rows="1" data-label="面向 Y（兩端是什麼）" placeholder=""></textarea></div><div class="fld"><label for="f8-2">類型 I（X 高、Y 高）：命名與例子</label><textarea id="f8-2" rows="2" data-label="類型 I（X 高、Y 高）：命名與例子" placeholder=""></textarea></div><div class="fld"><label for="f8-3">類型 II（X 低、Y 高）：命名與例子</label><textarea id="f8-3" rows="2" data-label="類型 II（X 低、Y 高）：命名與例子" placeholder=""></textarea></div><div class="fld"><label for="f8-4">類型 III（X 低、Y 低）：命名與例子</label><textarea id="f8-4" rows="2" data-label="類型 III（X 低、Y 低）：命名與例子" placeholder=""></textarea></div><div class="fld"><label for="f8-5">類型 IV（X 高、Y 低）：命名與例子</label><textarea id="f8-5" rows="2" data-label="類型 IV（X 高、Y 低）：命名與例子" placeholder=""></textarea></div><div class="fld"><label for="f8-6">為什麼選這兩個面向？理論依據是什麼？</label><textarea id="f8-6" rows="3" data-label="為什麼選這兩個面向？理論依據是什麼？" placeholder=""></textarea></div><details class="hint"><summary>寫完再看：想一想</summary><p>有沒有一格找不到任何例子？那是面向選得不好，還是一個值得追問的現象？</p></details></div></details>
+  </div>
+<div id="form9" class="card"><span class="no">09</span>
+    <h3>路徑圖／機制圖</h3><div class="en">Path and Mechanism Diagram</div>
+    <svg class="fig" viewBox="0 0 240 140" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ar9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1d5c63"/></marker><marker id="aw9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b4532a"/></marker></defs><rect x="4" y="92" width="60" height="28" rx="5" fill="#fff" stroke="#1d5c63" stroke-width="1.3"/><text x="34.0" y="110.0" text-anchor="middle" font-size="10.5" fill="#1d5c63">A（原因）</text><rect x="90" y="92" width="60" height="28" rx="5" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="120.0" y="110.0" text-anchor="middle" font-size="10.5" fill="#1d5c63">M 中介</text><rect x="176" y="92" width="60" height="28" rx="5" fill="#1d5c63" stroke="#1d5c63" stroke-width="1.3"/><text x="206.0" y="110.0" text-anchor="middle" font-size="10.5" fill="#fff">B（結果）</text><line x1="64" y1="106" x2="90" y2="106" stroke="#1d5c63" stroke-width="1.4" marker-end="url(#ar9)"/><line x1="150" y1="106" x2="176" y2="106" stroke="#1d5c63" stroke-width="1.4" marker-end="url(#ar9)"/><path d="M34,92 Q120,44 206,92" fill="none" stroke="#1d5c63" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ar9)"/><text x="120" y="50" text-anchor="middle" font-size="10" fill="#1d5c63" font-weight="normal">直接效果？</text><rect x="94" y="6" width="52" height="24" rx="5" fill="#fbefe8" stroke="#b4532a" stroke-width="1.3"/><text x="120.0" y="22.0" text-anchor="middle" font-size="11" fill="#b4532a">W 調節</text><line x1="120" y1="30" x2="120" y2="64" stroke="#b4532a" stroke-width="1.4" marker-end="url(#aw9)"/></svg>
+    <p>呈現概念間的方向性關係，以及可能的中介與調節機制。</p>
+    <p><span class="tag">適用</span>理論架構、研究假設、作用機制的探討。</p>
+    <p><span class="tag q">提問</span>A 如何影響 B？透過什麼機制？在什麼條件下？</p>
+    <p><span class="tag e">範例</span>校長領導如何透過教師專業學習社群影響教學效能？學校信任氣氛是否具調節作用？</p>
+  <details class="try" data-form="9" data-name="路徑圖"><summary>✏️ 用我的題目試一試<span class="cnt" id="cnt9"></span></summary><div class="trybody"><div class="fld"><label for="f9-0">A（原因）與 B（結果）</label><textarea id="f9-0" rows="1" data-label="A（原因）與 B（結果）" placeholder=""></textarea></div><div class="fld"><label for="f9-1">M 中介：A 透過什麼影響 B？</label><textarea id="f9-1" rows="2" data-label="M 中介：A 透過什麼影響 B？" placeholder=""></textarea></div><div class="fld"><label for="f9-2">W 調節：在什麼條件下影響會變強或變弱？</label><textarea id="f9-2" rows="2" data-label="W 調節：在什麼條件下影響會變強或變弱？" placeholder=""></textarea></div><div class="fld"><label for="f9-3">每一條箭頭的理論或文獻依據</label><textarea id="f9-3" rows="4" data-label="每一條箭頭的理論或文獻依據" placeholder=""></textarea></div><details class="hint"><summary>寫完再看：想一想</summary><p>把箭頭反過來（B 影響 A）說得通嗎？如果也說得通，你要靠什麼排除它？</p></details></div></details>
+  </div>
+<div id="form10" class="card"><span class="no">10</span>
+    <h3>循環圖／螺旋圖</h3><div class="en">Cycle and Spiral Diagram</div>
+    <svg class="fig" viewBox="0 0 240 140" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ar10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1d5c63"/></marker><marker id="aw10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b4532a"/></marker></defs><line x1="140" y1="34" x2="170" y2="56" stroke="#1d5c63" stroke-width="1.6" marker-end="url(#ar10)"/><line x1="170" y1="84" x2="140" y2="106" stroke="#1d5c63" stroke-width="1.6" marker-end="url(#ar10)"/><line x1="100" y1="106" x2="70" y2="84" stroke="#1d5c63" stroke-width="1.6" marker-end="url(#ar10)"/><line x1="70" y1="56" x2="100" y2="34" stroke="#1d5c63" stroke-width="1.6" marker-end="url(#ar10)"/><circle cx="120" cy="20" r="18" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="120" y="24" text-anchor="middle" font-size="11" fill="#1d5c63" font-weight="normal">計畫</text><circle cx="190" cy="70" r="18" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="190" y="74" text-anchor="middle" font-size="11" fill="#1d5c63" font-weight="normal">行動</text><circle cx="120" cy="120" r="18" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="120" y="124" text-anchor="middle" font-size="11" fill="#1d5c63" font-weight="normal">觀察</text><circle cx="50" cy="70" r="18" fill="#e6f1f2" stroke="#1d5c63" stroke-width="1.3"/><text x="50" y="74" text-anchor="middle" font-size="11" fill="#1d5c63" font-weight="normal">反思</text><path d="M100,70 a20,14 0 1,1 20,14" fill="none" stroke="#b4532a" stroke-width="1.4" marker-end="url(#aw10)"/><text x="120" y="72" text-anchor="middle" font-size="9.5" fill="#b4532a" font-weight="normal">再循環</text></svg>
+    <p>呈現現象的反覆發展、回饋、調整與持續演化。</p>
+    <p><span class="tag">適用</span>行動研究、教師專業學習、組織變革與政策實踐。</p>
+    <p><span class="tag q">提問</span>不同階段如何相互回饋？每次循環帶來什麼改變？</p>
+    <p><span class="tag e">範例</span>教師以「計畫、行動、觀察、反思」進行教學行動研究，每一輪循環如何修正做法？</p>
+  <details class="try" data-form="10" data-name="循環圖"><summary>✏️ 用我的題目試一試<span class="cnt" id="cnt10"></span></summary><div class="trybody"><div class="fld"><label for="f10-0">計畫</label><textarea id="f10-0" rows="2" data-label="計畫" placeholder=""></textarea></div><div class="fld"><label for="f10-1">行動</label><textarea id="f10-1" rows="2" data-label="行動" placeholder=""></textarea></div><div class="fld"><label for="f10-2">觀察</label><textarea id="f10-2" rows="2" data-label="觀察" placeholder=""></textarea></div><div class="fld"><label for="f10-3">反思</label><textarea id="f10-3" rows="2" data-label="反思" placeholder=""></textarea></div><div class="fld"><label for="f10-4">下一輪我要改變什麼？</label><textarea id="f10-4" rows="2" data-label="下一輪我要改變什麼？" placeholder=""></textarea></div><details class="hint"><summary>寫完再看：想一想</summary><p>第二輪和第一輪如果一模一樣，那只是重複，不是螺旋。改變的依據是哪一筆觀察？</p></details></div></details>
+  </div>
+</div></section>
+<section id="s2"><h2><span class="n">三</span>不同形構代表不同的思考能力</h2><div class="tw"><table>
+  <thead><tr><th>概念形構</th><th>思考方式</th><th>核心能力</th></tr></thead>
+  <tbody>
+    <tr><td>放射圖</td><td>發散式思考</td><td>探索與聯想</td></tr>
+    <tr><td>樹狀圖</td><td>階層式思考</td><td>分類與組織</td></tr>
+    <tr><td>魚骨圖</td><td>因果式思考</td><td>問題與成因分析</td></tr>
+    <tr><td>故事山</td><td>敘事與論證思考</td><td>問題意識建構</td></tr>
+    <tr><td>漏斗圖</td><td>收斂式思考</td><td>聚焦與界定</td></tr>
+    <tr><td>同心圓</td><td>多層次思考</td><td>脈絡化與系統分析</td></tr>
+    <tr><td>文氏圖</td><td>比較式思考</td><td>概念辨析</td></tr>
+    <tr><td>矩陣圖</td><td>交叉分析思考</td><td>類型化與抽象化</td></tr>
+    <tr><td>路徑圖</td><td>解釋性思考</td><td>關係與機制建構</td></tr>
+    <tr><td>循環圖</td><td>動態歷程思考</td><td>回饋與變革分析</td></tr>
+  </tbody>
+</table></div><div class="note">這十種形構是為論文寫作教學所整理的工具組合，並非某位學者提出的既定分類。尤其魚骨圖與路徑圖所呈現的因果關係，仍須透過理論、文獻或研究證據加以支持，不能僅憑圖形就認定因果成立。</div></section>
+<section id="s3"><h2><span class="n">四</span>我的三張圖</h2><p>針對自己的研究題目完成三種不同的概念形構。建議先在紙上畫，再把框與線寫進下面的欄位；手繪圖請拍照，繳交時一起附上。</p><div class="form"><div class="figbox"><div class="t">第一張：概念拆解圖</div><div class="fld"><label for="t1">我選的形構</label><select id="t1"><option value="">請選擇形構</option><option>樹狀圖</option><option>放射圖</option></select></div><div class="fld"><label for="n1">圖的內容（用文字寫出框與線）</label><textarea id="n1" rows="4" data-label="圖的內容（用文字寫出框與線）" placeholder="主要概念是什麼？次要概念與面向有哪些？"></textarea></div><div class="fld"><label for="w1">為什麼選這個形構？它讓我看見什麼、看不見什麼？</label><textarea id="w1" rows="2" data-label="為什麼選這個形構？它讓我看見什麼、看不見什麼？" placeholder=""></textarea></div></div><div class="figbox"><div class="t">第二張：概念關係圖</div><div class="fld"><label for="t2">我選的形構</label><select id="t2"><option value="">請選擇形構</option><option>魚骨圖</option><option>矩陣圖</option><option>同心圓</option><option>路徑圖</option><option>文氏圖</option><option>循環圖</option></select></div><div class="fld"><label for="n2">圖的內容（用文字寫出框與線）</label><textarea id="n2" rows="4" data-label="圖的內容（用文字寫出框與線）" placeholder="概念之間是什麼關係？有哪些理論或文獻作為依據？"></textarea></div><div class="fld"><label for="w2">為什麼選這個形構？它讓我看見什麼、看不見什麼？</label><textarea id="w2" rows="2" data-label="為什麼選這個形構？它讓我看見什麼、看不見什麼？" placeholder=""></textarea></div></div><div class="figbox"><div class="t">第三張：論證結構圖</div><div class="fld"><label for="t3">我選的形構</label><select id="t3"><option value="">請選擇形構</option><option>故事山</option><option>漏斗圖</option></select></div><div class="fld"><label for="n3">圖的內容（用文字寫出框與線）</label><textarea id="n3" rows="4" data-label="圖的內容（用文字寫出框與線）" placeholder="如何從文獻與議題脈絡，走向研究缺口與研究問題？"></textarea></div><div class="fld"><label for="w3">為什麼選這個形構？它讓我看見什麼、看不見什麼？</label><textarea id="w3" rows="2" data-label="為什麼選這個形構？它讓我看見什麼、看不見什麼？" placeholder=""></textarea></div></div><div class="claim"><div class="fld"><label for="claim">將圖轉成文字：一句核心論點</label><textarea id="claim" rows="2" data-label="將圖轉成文字：一句核心論點" placeholder="例：生成式 AI 進入課堂後，教師專業的重心從提供答案轉向判斷與引導。"></textarea></div><p style="margin:0 0 6px"><b>三至五句具有前後邏輯的論證架構</b>（至少三句）</p><div class="fld"><label for="a1">第 1 句</label><textarea id="a1" rows="1" data-label="第 1 句" placeholder=""></textarea></div><div class="fld"><label for="a2">第 2 句</label><textarea id="a2" rows="1" data-label="第 2 句" placeholder=""></textarea></div><div class="fld"><label for="a3">第 3 句</label><textarea id="a3" rows="1" data-label="第 3 句" placeholder=""></textarea></div><div class="fld"><label for="a4">第 4 句（選填）</label><textarea id="a4" rows="1" data-label="第 4 句（選填）" placeholder=""></textarea></div><div class="fld"><label for="a5">第 5 句（選填）</label><textarea id="a5" rows="1" data-label="第 5 句（選填）" placeholder=""></textarea></div></div></div><p style="margin-top:18px">同一個研究題目可以有不同的形構。嘗試改變圖形，也是在嘗試改變觀看問題的角度。</p></section>
+<section id="s4"><h2><span class="n">五</span>檢核與繳交</h2><div class="form"><div class="checks"><label><input type="checkbox" id="ck0"><span>三張圖指向同一個研究問題</span></label><label><input type="checkbox" id="ck1"><span>圖上每一個框都是一個說得出定義的概念</span></label><label><input type="checkbox" id="ck2"><span>每一條因果箭頭都有理論、文獻或證據，沒有的已標「？」</span></label><label><input type="checkbox" id="ck3"><span>核心論點是一句主張，不是題目也不是研究目的的改寫</span></label><label><input type="checkbox" id="ck4"><span>拿掉任何一句論證，前後就接不起來</span></label></div><div class="fld"><label for="shift">換一張圖之後，我對研究問題的看法有什麼不同？</label><textarea id="shift" rows="3" data-label="換一張圖之後，我對研究問題的看法有什麼不同？" placeholder=""></textarea></div><div class="fld"><label for="ask">我想帶到課堂討論的問題</label><textarea id="ask" rows="3" data-label="我想帶到課堂討論的問題" placeholder=""></textarea></div><div class="bar"><button class="pri" id="copy" type="button">複製成文字</button><button class="sec" id="clr" type="button">清除全部</button><span class="stat" id="msg" role="status" aria-live="polite"></span></div><p class="stat">依 Moodle 公告貼上文字，並附上手繪圖照片。</p><textarea id="out" readonly aria-label="整理後的文字"></textarea></div><div class="closing">畫圖不是為了美化論文，而是為了檢驗思考；理論不是為了裝飾論文，而是為了讓概念之間的關係具有解釋力。</div></section>
+<footer>國立臺灣師範大學｜115-1 教育與社會科學研究法｜授課教師：陳佩英 教授</footer>
+</div>
+<script>
+(function(){
+var KEY="rm115-concept-forms", $=function(i){return document.getElementById(i)};
+var all=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var fields=function(){return all('.fld input,.fld textarea,.fld select,.checks input')};
+var ok=false; try{localStorage.setItem('__p','1');localStorage.removeItem('__p');ok=true}catch(e){}
+function grow(t){ if(!t.offsetParent) return; t.style.height='auto';
+  t.style.height=(t.scrollHeight+t.offsetHeight-t.clientHeight)+'px'; }
+function growAll(){ all('textarea').forEach(grow) }
+function val(i){var el=$(i); return el?el.value.trim():''}
+function paint(){
+  all('details.try').forEach(function(d){
+    var a=d.querySelectorAll('textarea'), n=0;
+    for(var i=0;i<a.length;i++) if(a[i].value.trim()) n++;
+    $('cnt'+d.getAttribute('data-form')).textContent=n?'已寫 '+n+' / '+a.length:'';
+  });
+}
+function save(){
+  if(!ok) return;
+  var d={}; fields().forEach(function(f){ if(f.type==='checkbox'){if(f.checked)d[f.id]=1} else if(f.value) d[f.id]=f.value });
+  try{localStorage.setItem(KEY,JSON.stringify(d)); $('msg').textContent='已暫存於此瀏覽器'}
+  catch(e){$('msg').textContent='無法暫存，請記得複製內容'}
+}
+function load(){
+  if(!ok){$('warn').style.display='block'; $('clr').disabled=true; return}
+  try{var d=JSON.parse(localStorage.getItem(KEY)||'{}');
+    fields().forEach(function(f){ if(f.type==='checkbox') f.checked=!!d[f.id]; else if(typeof d[f.id]==='string') f.value=d[f.id] });
+  }catch(e){}
+}
+function labelled(ids){ var L=[]; ids.forEach(function(el){ if(el.value.trim()) L.push('・'+el.getAttribute('data-label'), '　'+el.value.trim()) }); return L }
+function text(){
+  var L=['【115-1 教育與社會科學研究法｜我的概念形構】','姓名：'+(val('who')||'（未填）'),'研究題目：'+(val('title')||'（未填）'),
+         '研究問題（目前版本）：'+(val('rq')||'（未填）'),''];
+  var names=['第一張：概念拆解圖','第二張：概念關係圖','第三張：論證結構圖'];
+  [1,2,3].forEach(function(k){
+    L.push('【'+names[k-1]+'】形構：'+(val('t'+k)||'（未選）'));
+    L.push(val('n'+k)||'（未填）');
+    if(val('w'+k)) L.push('選擇理由與發現：'+val('w'+k));
+    L.push('');
+  });
+  L.push('【一句核心論點】', val('claim')||'（未填）', '', '【論證架構】');
+  var n=0; ['a1','a2','a3','a4','a5'].forEach(function(i){ if(val(i)) L.push((++n)+'. '+val(i)) });
+  if(!n) L.push('（未填）');
+  var done=all('.checks input').filter(function(c){return c.checked}).length;
+  L.push('','【自我檢核】'+done+' / '+all('.checks input').length+' 項');
+  if(val('shift')) L.push('【換一張圖，我看見的不同】',val('shift'));
+  if(val('ask')) L.push('【帶到課堂的問題】',val('ask'));
+  all('details.try').forEach(function(d){
+    var x=labelled(Array.prototype.slice.call(d.querySelectorAll('textarea')));
+    if(x.length){ L.push('','【試作：'+d.getAttribute('data-name')+'】'); L=L.concat(x) }
+  });
+  return L.join('\n');
+}
+document.addEventListener('input',function(e){
+  if(e.target.tagName==='TEXTAREA') grow(e.target);
+  paint(); save();
+});
+document.addEventListener('change',save);
+document.addEventListener('toggle',growAll,true);
+window.addEventListener('resize',growAll);
+window.addEventListener('beforeprint',growAll);
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('.stuck a'); if(!a) return;
+  var d=document.querySelector(a.getAttribute('href')+' details.try'); if(d) d.open=true;
+});
+$('copy').addEventListener('click',function(){
+  var o=$('out'); o.value=text(); o.style.display='block'; grow(o);
+  var done=function(){$('msg').textContent='已複製，可貼到 Moodle'};
+  var fail=function(){o.focus();o.select();$('msg').textContent='請在下方文字框按 Ctrl／Cmd + C 複製'};
+  try{ navigator.clipboard.writeText(o.value).then(done,fail) }catch(err){fail()}
+});
+var timer=null;
+$('clr').addEventListener('click',function(){
+  var b=$('clr');
+  if(!b.getAttribute('data-arm')){ b.setAttribute('data-arm','1'); b.textContent='再按一次確認清除';
+    timer=setTimeout(function(){b.removeAttribute('data-arm');b.textContent='清除全部'},4000); return }
+  clearTimeout(timer); b.removeAttribute('data-arm'); b.textContent='清除全部';
+  fields().forEach(function(f){ if(f.type==='checkbox') f.checked=false; else f.value='' });
+  try{localStorage.removeItem(KEY)}catch(err){}
+  $('out').style.display='none'; $('msg').textContent='已清除'; growAll(); paint();
+});
+load(); growAll(); paint();
+window.addEventListener('load',growAll);
+})();
+</script>
+</body>
+</html>
